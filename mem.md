@@ -1,10 +1,10 @@
 Bash script for mem located [here](https://github.com/I-LeCorbeau/tint2-executors/blob/master/mem)
 
-Sample executor
+Sample executor:
 
----------------------------------
-
-<p>    `# Executor 1    
+<pre><code>  
+#-------------------------------------  
+# Executor 1    
 execp = new    
 execp_command = ~/.config/tint2/executors/mem    
 execp_interval = 10    
@@ -23,4 +23,4 @@ execp_padding = 5 0
 execp_background_id = 2  
 execp_centered = 0  
 execp_icon_w = 24  
-execp_icon_h = 24  `    </p>
+execp_icon_h = 24    </code></pre>
