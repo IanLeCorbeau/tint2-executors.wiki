@@ -1,3 +1,5 @@
+![](https://github.com/I-LeCorbeau/tint2-executors/blob/master/.previews/ram.png)
+
 Bash script for mem located [here](https://github.com/I-LeCorbeau/tint2-executors/blob/master/mem)
 
 Sample executor:
