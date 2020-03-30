@@ -4,5 +4,5 @@ Usage:
 
 * [cpu](https://github.com/I-LeCorbeau/tint2-executors/wiki/cpu)
 * [mem](https://github.com/I-LeCorbeau/tint2-executors/wiki/mem)
-* network
+* [network](https://github.com/I-LeCorbeau/tint2-executors/wiki/network)
 * volume
