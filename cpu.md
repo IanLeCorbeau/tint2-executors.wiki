@@ -3,7 +3,8 @@ Bash script for cpu located [here](https://github.com/I-LeCorbeau/tint2-executor
 Sample executor:
 
 ---------------------------------
-
+execp = new  
+execp_command = ~/.config/tint2/executors/cpu  
 execp_interval = 1  
 execp_has_icon = 1  
 execp_cache_icon = 1  
